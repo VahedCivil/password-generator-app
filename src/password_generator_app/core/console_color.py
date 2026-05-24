@@ -1,0 +1,45 @@
+
+class Fore:
+    Black = "\033[30m"
+    Red = "\033[31m"
+    Green = "\033[32m"
+    Yellow = "\033[33m"
+    Blue = "\033[34m"
+    Magenta = "\033[35m"
+    Cyan = "\033[36m"
+    White = "\033[37m"
+    Bright_Black = "\033[90m"
+    Bright_Red = "\033[91m"
+    Bright_Green = "\033[92m"
+    Bright_Yellow = "\033[93m"
+    Bright_Blue = "\033[94m"
+    Bright_Magenta = "\033[95m"
+    Bright_Cyan = "\033[96m"
+    Bright_White = "\033[97m"
+
+
+class Back:
+    Black = "\033[40m"
+    Red = "\033[41m"
+    Green = "\033[42m"
+    Yellow = "\033[43m"
+    Blue = "\033[44m"
+    Magenta = "\033[45m"
+    Cyan = "\033[46m"
+    White = "\033[47m"
+    Bright_Black = "\033[100m"
+    Bright_Red = "\033[101m"
+    Bright_Green = "\033[102m"
+    Bright_Yellow = "\033[103m"
+    Bright_Blue = "\033[104m"
+    Bright_Magenta = "\033[105m"
+    Bright_Cyan = "\033[106m"
+    Bright_White = "\033[107m"
+
+class Style:
+    Reset = "\033[00m"
+    Bold = "\033[1m"
+    Underline = "\033[4m"
+    Reverse = "\033[7m"
+    Italic = "\033[3m"
+
